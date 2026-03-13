@@ -1,0 +1,2 @@
+Ollama installed in your system with qwen2.5:3b-instruct pulled locally
+Python installed and ready to run
